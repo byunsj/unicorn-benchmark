@@ -1,5 +1,9 @@
 # 🦄 UniCoRn: A Benchmark for Unified Compression and Reranking
 
+[![arXiv](https://img.shields.io/badge/arXiv-2611.35302-b31b1c)](https://arxiv.org/abs/2611.35302)
+[![Models](https://img.shields.io/badge/%F0%9F%A4%97_Models-unicorn--rerank-yellow)](https://huggingface.co/unicorn-rerank)
+[![Dataset](https://img.shields.io/badge/%F0%9F%A4%97_Dataset-unicorn--benchmark-yellow)](https://huggingface.co/datasets/unicorn-rerank/unicorn-benchmark)
+
 Context compressors are usually evaluated with reranking held fixed: a frozen
 reranker selects the documents, and the compressor is scored only on how it
 prunes them. UniCoRn evaluates both jobs together, since a compressor that
@@ -196,8 +200,8 @@ whose card reports what the open embedder retrieves.
 
 | Method | Default threshold | Notes |
 | --- | --- | --- |
-| `comp-h` | 0.3 | ours, extractive; reranks and prunes in one pass |
-| `comp-s` | — | ours, soft compression into memory embeddings |
+| [`comp-h`](https://huggingface.co/unicorn-rerank/unicorn-comp-h) | 0.3 | ours, extractive; reranks and prunes in one pass |
+| [`comp-s`](https://huggingface.co/unicorn-rerank/unicorn-comp-s) | — | ours, soft compression into memory embeddings |
 | `provence` | 0.1 | DeBERTa-v3 |
 | `xprovence` | 0.3 | BGE-M3-v2 |
 | `open-provence` | 0.1 | Large, 310M |
